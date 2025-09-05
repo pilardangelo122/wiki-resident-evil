@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resident Evil Wiki</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header" style="background-image: url('https://i.pinimg.com/736x/e5/3e/f7/e53ef7b2217b0c01b870448946ee22b7.jpg');">
+        <h1 class="header__title">Resident Evil Wiki</h1>
+        <p class="header__subtitle">Desentrañando el horror biológico</p>
+    </header>
+    
+    <nav class="navbar">
+        <ul class="navbar__list">
+            <li class="navbar__item"><a href="#lore" class="navbar__link">Lore</a></li>
+            <li class="navbar__item"><a href="#personajes" class="navbar__link">Personajes</a></li>
+            <li class="navbar__item"><a href="#juegos" class="navbar__link">Juegos</a></li>
+        </ul>
+    </nav>
+    
+    <main class="container">
+        <section id="lore" class="section">
+            <h2 class="section__title">El Lore de Resident Evil</h2>
+            <div class="lore-content">
+                <article class="lore-article">
+                    <h3>La Corporación Umbrella y el Virus T</h3>
+                    <p>La Corporación Umbrella fue fundada en 1968 por el Dr. Oswell E. Spencer, el Dr. Edward Ashford y Lord Marcus. Su objetivo era la investigación farmacéutica, pero en secreto, se enfocaban en el desarrollo de armas biológicas. El Virus T, derivado del Virus Progenitor, fue su primer logro. Este virus muta a los seres vivos en muertos vivientes conocidos como 'zombies'.</p>
+                </article>
+                <article class="lore-article">
+                    <h3>El Incidente de Raccoon City</h3>
+                    <p>En 1998, una fuga masiva del Virus T en los laboratorios de Umbrella desató un brote que arrasó con la ciudad de Raccoon City. El incidente obligó al gobierno de los Estados Unidos a tomar medidas drásticas, incluyendo el bombardeo de la ciudad, para contener la amenaza. Este evento es el punto de inflexión que marca el fin de Umbrella y el inicio de la lucha global contra el bioterrorismo.</p>
+                </article>
+            </div>
+        </section>
+        
+        <section id="personajes" class="section">
+            <h2 class="section__title">Personajes Principales</h2>
+            <div class="character-grid">
+                <div class="character-card" data-character-id="leon">
+                    <img src="https://i.pinimg.com/736x/54/12/b1/5412b1a1aac1331fc7a5087083b348ca.jpg" alt="Leon S. Kennedy">
+                    <h3 class="character-card__name">Leon S. Kennedy</h3>
+                </div>
+                <div class="character-card" data-character-id="jill">
+                    <img src="https://i.pinimg.com/736x/e0/cc/24/e0cc243d4a2db832ab9fbc2e8c3be750.jpg" alt="Jill Valentine">
+                    <h3 class="character-card__name">Jill Valentine</h3>
+                </div>
+                <div class="character-card" data-character-id="chris">
+                    <img src="https://i.pinimg.com/736x/84/4d/29/844d29fd97b8fec611488cbaedc44419.jpg" alt="Chris Redfield">
+                    <h3 class="character-card__name">Chris Redfield</h3>
+                </div>
+                <div class="character-card" data-character-id="ada">
+                    <img src="https://i.pinimg.com/736x/35/86/d5/3586d5b3dbc6921fbdbdedabd4cee0e9.jpg" alt="Ada Wong">
+                    <h3 class="character-card__name">Ada Wong</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="juegos" class="section">
+            <h2 class="section__title">Juegos</h2>
+            <div class="game-list">
+                <article class="game-card">
+                    <h3>Resident Evil (1996)</h3>
+                    <p>El juego que definió el género de "survival horror". Los miembros de S.T.A.R.S., Chris Redfield y Jill Valentine, investigan una extraña mansión en los bosques de Raccoon City.</p>
+                </article>
+                <article class="game-card">
+                    <h3>Resident Evil 2 (1998)</h3>
+                    <p>Dos meses después del primer juego, el novato de la policía Leon S. Kennedy y la estudiante Claire Redfield llegan a una Raccoon City invadida por zombies. Su única meta: sobrevivir.</p>
+                </article>
+                <article class="game-card">
+                    <h3>Resident Evil 3: Nemesis (1999)</h3>
+                    <p>Jill Valentine intenta escapar de una Raccoon City condenada, perseguida por la imparable arma biológica de Umbrella, Nemesis.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <p>&copy; 2025 Resident Evil Wiki. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
